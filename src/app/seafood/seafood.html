@@ -1,0 +1,20 @@
+<div class="container py-5">
+  <div class="row g-3">
+    @for (oneRecipe of pizza; track oneRecipe.recipe_id) {
+    <div class="col-md-3 hamada">
+      <div>
+        <div class="card" style="width: 18rem">
+          <img [src]="oneRecipe.image_url" class="card-img-top hamada-img" alt="..." />
+          <div class="card-body">
+            <h5 class="card-title">{{ oneRecipe.title }}</h5>
+            <p class="card-text">
+              Some quick example text to build on the card title and make up the
+              bulk of the card's content.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+</div>
